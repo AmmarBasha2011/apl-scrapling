@@ -1,20 +1,20 @@
 {
-  "name": "scrapling",
-  "package": "scrapling",
-  "version": "1.0.0",
-  "title": "مكتبة scrapling — مكتبة scrapling للغة APL للغة APL",
-  "description": "مكتبة scrapling للغة APL. كلمات عربية للغة APL تلف حزمة scrapling.",
-  "entry": "scrapling_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scrapling"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scrapling"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scrapling"
+ "name": "scrapling",
+ "package": "scrapling",
+ "version": "1.0.0",
+ "title": "مكتبة scrapling للغة APL",
+ "description": "مكتبة scrapling للغة APL. كلمات عربية للغة APL تلف حزمة scrapling.",
+ "entry": "scrapling_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scrapling"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scrapling"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scrapling"
 }
